@@ -5,7 +5,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Tsinswreng.CsTreeTest" Version="0.1.1-alpha" />
+		<ProjectReference Include="../../../CsTreeTest/proj/Tsinswreng.CsTreeTest/Tsinswreng.CsTreeTest.csproj" />
 		<!-- 版本要跟着 CsKeyNode 走, 否则 NU1605 包降级 -->
 		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.8" />
 	</ItemGroup>

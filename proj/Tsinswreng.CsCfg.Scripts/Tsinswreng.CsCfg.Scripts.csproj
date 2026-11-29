@@ -14,7 +14,7 @@
 
 	<ItemGroup>
 		<!-- 與 TswgCsTpl_Lib / Ngan.Dict / CsSql 的 Scripts 一致, 固定從 NuGet 引用 -->
-		<PackageReference Include="Tsinswreng.CsSh" Version="0.3.0-alpha" />
+		<ProjectReference Include="../../../CsSh/proj/Tsinswreng.CsSh/Tsinswreng.CsSh.csproj" />
 	</ItemGroup>
 
 </Project>
